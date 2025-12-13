@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Recommendation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact Us</a>
+</nav>
+
+<section class="intro">
+  <h1>Travel Recommendation Website</h1>
+  <p>Select a category to see destinations.</p>
+
+  <button onclick="showCategory('beach')">Beach</button>
+  <button onclick="showCategory('temple')">Temple</button>
+  <button onclick="showCategory('country')">Country</button>
+
+  <br><br>
+
+  <label>Select Country:</label>
+  <select id="countrySelect">
+    <option value="">--Choose--</option>
+    <option value="Indoneshia">Indoneshia</option>
+    <option value="Pakistan">Pakistan</option>
+  </select>
+
+  <button onclick="filterByCountry()">Search</button>
+</section>
+
+<section id="output" class="output"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
